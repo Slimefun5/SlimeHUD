@@ -7,20 +7,42 @@ import java.util.logging.Level;
 import org.bukkit.boss.BarColor;
 
 import io.github.schntgaispock.slimehud.SlimeHUD;
-import lombok.Data;
-import lombok.experimental.UtilityClass;
+
 import net.md_5.bungee.api.ChatColor;
 
-@UtilityClass
-public class Util {
-    @Data
-    private class RGB {
+public final class Util {
+    private Util() {}
+
+    private static class RGB {
         private final int red;
         private final int green;
         private final int blue;
 
+        public RGB(int red, int green, int blue) {
+            this.red = red;
+            this.green = green;
+            this.blue = blue;
+        }
+
         public int[] asArray() {
             return new int[] {red, green, blue};
+        }
+
+        @Override
+        public boolean equals(Object obj) {
+            if (this == obj) return true;
+            if (obj == null || getClass() != obj.getClass()) return false;
+            RGB rgb = (RGB) obj;
+            return red == rgb.red && green == rgb.green && blue == rgb.blue;
+        }
+
+        @Override
+        public int hashCode() {
+            int result = 1;
+            result = 31 * result + red;
+            result = 31 * result + green;
+            result = 31 * result + blue;
+            return result;
         }
     }
 

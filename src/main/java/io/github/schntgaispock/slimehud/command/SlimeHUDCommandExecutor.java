@@ -67,7 +67,7 @@ public class SlimeHUDCommandExecutor implements CommandExecutor {
     private void sendInfo(Player player) {
         player.sendMessage(
             "",
-            "§a§lSlimeHUD §7- §2Version " + SlimeHUD.getInstance().getPluginVersion(),
+            "§a§lSlimeHUD §7- §2Version " + SlimeHUD.getInstance().getDescription().getVersion(),
             "§7------",
             "§a§lWiki §7- §2https://schn.pages.dev/slimehud",
             "§a§lIssues §7- §2https://github.com/SchnTgaiSpock/SlimeHUD/issues",

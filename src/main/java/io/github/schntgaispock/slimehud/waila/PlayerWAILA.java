@@ -13,17 +13,16 @@ import org.bukkit.scheduler.BukkitRunnable;
 
 import io.github.schntgaispock.slimehud.SlimeHUD;
 import io.github.schntgaispock.slimehud.util.Util;
-import io.github.thebusybiscuit.slimefun4.api.items.SlimefunItem;
-import lombok.Getter;
+import io.github.thebusybiscuit.slimefun5.api.items.SlimefunItem;
+
 import me.mrCookieSlime.Slimefun.api.BlockStorage;
 import net.md_5.bungee.api.ChatMessageType;
 import net.md_5.bungee.api.chat.TextComponent;
 
 public class PlayerWAILA extends BukkitRunnable {
 
-    final private @Nonnull
-    @Getter Player player;
-    final private @Getter BossBar WAILABar; // Bossbar
+    final private @Nonnull Player player;
+    final private BossBar WAILABar; // Bossbar
     final private String WAILALocation;
     final private boolean useAutoBossBarColor;
     final private boolean keepTextColors;
@@ -31,15 +30,12 @@ public class PlayerWAILA extends BukkitRunnable {
      * Returns an empty string if not a Slimefun item. Otherwise returns the
      * formatted item name
      */
-    @Getter
     private String facing = "";
-    @Getter
     private String facingBlock = "";
-    @Getter
     private String facingBlockInfo = "";
     private String previousFacing = "";
 
-    private @Getter boolean paused;
+    private boolean paused;
 
     public PlayerWAILA(@Nonnull Player player) {
         this.WAILALocation = SlimeHUD.getInstance().getConfig().getString("waila.location");
@@ -132,6 +128,30 @@ public class PlayerWAILA extends BukkitRunnable {
     public PlayerWAILA setVisible(boolean visible) {
         WAILABar.setVisible(visible);
         return this;
+    }
+
+    public Player getPlayer() {
+        return player;
+    }
+
+    public BossBar getWAILABar() {
+        return WAILABar;
+    }
+
+    public String getFacing() {
+        return facing;
+    }
+
+    public String getFacingBlock() {
+        return facingBlock;
+    }
+
+    public String getFacingBlockInfo() {
+        return facingBlockInfo;
+    }
+
+    public boolean isPaused() {
+        return paused;
     }
 
     @Override

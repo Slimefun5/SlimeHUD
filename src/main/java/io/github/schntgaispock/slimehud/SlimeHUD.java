@@ -14,13 +14,13 @@ import io.github.mooy1.infinitylib.core.AbstractAddon;
 import io.github.mooy1.infinitylib.core.AddonConfig;
 import io.github.schntgaispock.slimehud.command.CommandManager;
 import io.github.schntgaispock.slimehud.waila.WAILAManager;
-import io.github.thebusybiscuit.slimefun4.libraries.dough.updater.BlobBuildUpdater;
-import lombok.Getter;
+import io.github.thebusybiscuit.slimefun5.libraries.dough.updater.BlobBuildUpdater;
+
 
 public class SlimeHUD extends AbstractAddon {
 
-    @Getter AddonConfig playerData;
-    static @Getter SlimeHUD instance;
+    AddonConfig playerData;
+    static SlimeHUD instance;
     private HudController hudController;
     private TranslationManager translationManager;
 
@@ -83,5 +83,13 @@ public class SlimeHUD extends AbstractAddon {
 
     public static NamespacedKey newNamespacedKey(@Nonnull String name) {
         return new NamespacedKey(SlimeHUD.getInstance(), name);
+    }
+
+    public AddonConfig getPlayerData() {
+        return playerData;
+    }
+
+    public static SlimeHUD getInstance() {
+        return instance;
     }
 }

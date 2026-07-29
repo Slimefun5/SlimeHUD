@@ -16,7 +16,7 @@ import org.bukkit.event.player.PlayerJoinEvent;
 import org.bukkit.event.player.PlayerQuitEvent;
 
 import io.github.schntgaispock.slimehud.SlimeHUD;
-import lombok.Getter;
+
 
 /**
  * Keeps track of all the online players and their HUDs
@@ -24,7 +24,7 @@ import lombok.Getter;
 public class WAILAManager implements Listener {
 
     private static WAILAManager instance;
-    private @Getter Map<UUID, PlayerWAILA> wailas = new HashMap<>();
+    private Map<UUID, PlayerWAILA> wailas = new HashMap<>();
 
     private WAILAManager() {
     }
@@ -93,4 +93,7 @@ public class WAILAManager implements Listener {
         Bukkit.getPluginManager().registerEvents(getInstance(), SlimeHUD.getInstance());
     }
 
+    public Map<UUID, PlayerWAILA> getWailas() {
+        return wailas;
+    }
 }

@@ -4,13 +4,12 @@ import java.text.NumberFormat;
 
 import javax.annotation.Nonnull;
 
-import lombok.experimental.UtilityClass;
-
 /**
  * Utility class containing various formatting functions for your HUD text
  */
-@UtilityClass
-public class HudBuilder {
+public final class HudBuilder {
+
+    private HudBuilder() {}
 
     private static NumberFormat nf = NumberFormat.getInstance();
 
