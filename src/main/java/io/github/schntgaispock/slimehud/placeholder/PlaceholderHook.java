@@ -40,15 +40,14 @@ public class PlaceholderHook extends PlaceholderExpansion {
             String[] split = params.split("_");
             PlayerWAILA playerWAILA = wailaManager.getWailas().get(player.getUniqueId());
             switch (split.length) {
-                case 1 -> {
+                case 1:
                     return playerWAILA.getFacing();
-                }
-                case 2 -> {
+                case 2:
                     return playerWAILA.getFacingBlock();
-                }
-                case 3 -> {
+                case 3:
                     return playerWAILA.getFacingBlockInfo();
-                }
+                default:
+                    break;
             }
         }
 

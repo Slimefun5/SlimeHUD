@@ -64,9 +64,9 @@ public final class Util {
         if (colorCode == 'x') {
             try {
                 final String stripped = name.replace("§", "");
-                final int red = Integer.parseInt(stripped, 1, 3, 16);
-                final int green = Integer.parseInt(stripped, 3, 5, 16);
-                final int blue = Integer.parseInt(stripped, 5, 7, 16);
+                final int red = Integer.parseInt(stripped.substring(1, 3), 16);
+                final int green = Integer.parseInt(stripped.substring(3, 5), 16);
+                final int blue = Integer.parseInt(stripped.substring(5, 7), 16);
 
                 final RGB rgb = new RGB(red, green, blue);
 
@@ -86,23 +86,42 @@ public final class Util {
             }
         }
 
-        return switch (colorCode) {
-            case '4', 'c' ->  BarColor.RED;
-            case '6', 'e' -> BarColor.YELLOW;
-            case '2', 'a' -> BarColor.GREEN;
-            case '3', 'b' -> BarColor.BLUE;
-            case '1', '5', '9' -> BarColor.PURPLE;
-            case 'd' -> BarColor.PINK;
-            default -> BarColor.WHITE;
-        };
+        switch (colorCode) {
+            case '4':
+            case 'c':
+                return BarColor.RED;
+            case '6':
+            case 'e':
+                return BarColor.YELLOW;
+            case '2':
+            case 'a':
+                return BarColor.GREEN;
+            case '3':
+            case 'b':
+                return BarColor.BLUE;
+            case '1':
+            case '5':
+            case '9':
+                return BarColor.PURPLE;
+            case 'd':
+                return BarColor.PINK;
+            default:
+                return BarColor.WHITE;
+        }
     }
 
     public static BarColor pickBarColorFromColor(String color) {
         switch (color.trim()) {
-            case "red", "yellow", "green", "blue", "purple", "pink", "white":
+            case "red":
+            case "yellow":
+            case "green":
+            case "blue":
+            case "purple":
+            case "pink":
+            case "white":
                 return BarColor.valueOf(color.toUpperCase());
-
-            case "default", "inherit":
+            case "default":
+            case "inherit":
                 return BarColor.WHITE;
         
             default:

@@ -1,0 +1,13 @@
+hud:
+  network-size: 'ขนาดเครือข่าย: %size%'
+  idle: 'ว่างงาน'
+  not-generating: 'ไม่ได้ผลิตพลังงาน'
+  channel: 'ช่อง:'
+command:
+  no-permission: 'คุณไม่มีสิทธิ์เปิดหรือปิด HUD ของคุณ!'
+  disabled: 'HUD ถูกปิดใช้งาน!'
+  disabled-in-world: 'HUD ถูกปิดใช้งานในโลกนี้!'
+  toggled-off: 'ปิด HUD แล้ว'
+  toggled-on: 'เปิด HUD แล้ว'
+  version: 'เวอร์ชัน %version%'
+  issues: 'รายงานข้อผิดพลาด'

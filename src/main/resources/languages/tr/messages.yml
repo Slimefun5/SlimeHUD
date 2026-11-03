@@ -1,0 +1,13 @@
+hud:
+  network-size: 'Ağ Boyutu: %size%'
+  idle: 'Boşta'
+  not-generating: 'Üretmiyor'
+  channel: 'Kanal:'
+command:
+  no-permission: 'HUD''unu açıp kapatma iznin yok!'
+  disabled: 'HUD devre dışı!'
+  disabled-in-world: 'HUD bu dünyada devre dışı!'
+  toggled-off: 'HUD kapatıldı'
+  toggled-on: 'HUD açıldı'
+  version: 'Sürüm %version%'
+  issues: 'Hata bildirimleri'

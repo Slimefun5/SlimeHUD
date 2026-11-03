@@ -1,0 +1,13 @@
+hud:
+  network-size: 'Verkon koko: %size%'
+  idle: 'Joutilas'
+  not-generating: 'Ei tuota'
+  channel: 'Kanava:'
+command:
+  no-permission: 'Sinulla ei ole oikeutta vaihtaa HUD:si tilaa!'
+  disabled: 'HUD on poistettu käytöstä!'
+  disabled-in-world: 'HUD on poistettu käytöstä tässä maailmassa!'
+  toggled-off: 'HUD pois päältä'
+  toggled-on: 'HUD päällä'
+  version: 'Versio %version%'
+  issues: 'Virheraportit'

@@ -1,0 +1,13 @@
+hud:
+  network-size: 'Tinklo dydis: %size%'
+  idle: 'Neveikia'
+  not-generating: 'Negamina'
+  channel: 'Kanalas:'
+command:
+  no-permission: 'Neturi leidimo įjungti ar išjungti savo HUD!'
+  disabled: 'HUD išjungtas!'
+  disabled-in-world: 'HUD šiame pasaulyje išjungtas!'
+  toggled-off: 'HUD išjungtas'
+  toggled-on: 'HUD įjungtas'
+  version: 'Versija %version%'
+  issues: 'Pranešimai apie klaidas'

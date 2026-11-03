@@ -1,0 +1,13 @@
+hud:
+  network-size: 'Ukuran Jaringan: %size%'
+  idle: 'Menganggur'
+  not-generating: 'Tidak menghasilkan'
+  channel: 'Saluran:'
+command:
+  no-permission: 'Kamu tidak punya izin untuk mengaktifkan atau menonaktifkan HUD-mu!'
+  disabled: 'HUD dinonaktifkan!'
+  disabled-in-world: 'HUD dinonaktifkan di dunia ini!'
+  toggled-off: 'HUD dimatikan'
+  toggled-on: 'HUD dinyalakan'
+  version: 'Versi %version%'
+  issues: 'Laporan bug'

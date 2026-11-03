@@ -1,0 +1,13 @@
+hud:
+  network-size: 'ネットワークの規模: %size%'
+  idle: '待機中'
+  not-generating: '発電していない'
+  channel: 'チャンネル:'
+command:
+  no-permission: 'HUD を切り替える権限がありません！'
+  disabled: 'HUD は無効になっています！'
+  disabled-in-world: 'このワールドでは HUD は無効になっています！'
+  toggled-off: 'HUD をオフにしました'
+  toggled-on: 'HUD をオンにしました'
+  version: 'バージョン %version%'
+  issues: '不具合の報告'

@@ -1,0 +1,13 @@
+hud:
+  network-size: 'Μέγεθος δικτύου: %size%'
+  idle: 'Σε αδράνεια'
+  not-generating: 'Δεν παράγει'
+  channel: 'Κανάλι:'
+command:
+  no-permission: 'Δεν έχεις άδεια να εναλλάξεις το HUD σου!'
+  disabled: 'Το HUD είναι απενεργοποιημένο!'
+  disabled-in-world: 'Το HUD είναι απενεργοποιημένο σε αυτόν τον κόσμο!'
+  toggled-off: 'Το HUD απενεργοποιήθηκε'
+  toggled-on: 'Το HUD ενεργοποιήθηκε'
+  version: 'Έκδοση %version%'
+  issues: 'Αναφορές σφαλμάτων'

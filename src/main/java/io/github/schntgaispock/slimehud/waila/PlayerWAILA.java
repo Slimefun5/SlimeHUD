@@ -1,10 +1,13 @@
 package io.github.schntgaispock.slimehud.waila;
 
+import java.util.Set;
+
 import javax.annotation.Nonnull;
 
 import org.bukkit.Bukkit;
 import org.bukkit.ChatColor;
 import org.bukkit.Location;
+import org.bukkit.Material;
 import org.bukkit.block.Block;
 import org.bukkit.boss.BarStyle;
 import org.bukkit.boss.BossBar;
@@ -15,11 +18,16 @@ import io.github.schntgaispock.slimehud.SlimeHUD;
 import io.github.schntgaispock.slimehud.util.Util;
 import io.github.thebusybiscuit.slimefun5.api.items.SlimefunItem;
 
+import io.github.thebusybiscuit.slimefun5.implementation.Slimefun;
+import io.github.thebusybiscuit.slimefun5.utils.compatibility.MaterialCompat;
+import io.github.thebusybiscuit.slimefun5.utils.compatibility.ReflectionCompat;
 import me.mrCookieSlime.Slimefun.api.BlockStorage;
 import net.md_5.bungee.api.ChatMessageType;
 import net.md_5.bungee.api.chat.TextComponent;
 
 public class PlayerWAILA extends BukkitRunnable {
+
+    private static final int REACH = 5;
 
     final private @Nonnull Player player;
     final private BossBar WAILABar; // Bossbar
@@ -86,7 +94,7 @@ public class PlayerWAILA extends BukkitRunnable {
                 break;
 
             case "hotbar":
-                getPlayer().spigot().sendMessage(ChatMessageType.ACTION_BAR, new TextComponent(facing));
+                ReflectionCompat.invoke(getPlayer().spigot(), "sendMessage", ChatMessageType.ACTION_BAR, TextComponent.fromLegacyText(facing));
                 break;
             default:
                 break;
@@ -95,8 +103,8 @@ public class PlayerWAILA extends BukkitRunnable {
     }
 
     private void updateFacing() {
-        Block targetBlock = player.getTargetBlockExact(5);
-        if (targetBlock == null) {
+        Block targetBlock = player.getTargetBlock((Set<Material>) null, REACH);
+        if (targetBlock == null || MaterialCompat.isAir(targetBlock.getType())) {
             clearFacing();
             return;
         }
@@ -109,7 +117,7 @@ public class PlayerWAILA extends BukkitRunnable {
 
         Location target = targetBlock.getLocation();
         HudRequest request = new HudRequest(item, target, player);
-        facingBlock = SlimeHUD.getTranslationManager().getItemName(player, item);
+        facingBlock = Slimefun.getItemTranslationService().getName(player, item);
         facingBlockInfo = SlimeHUD.getHudController().processRequest(request);
         facing = ChatColor.translateAlternateColorCodes('&', facingBlock + (facingBlockInfo.isEmpty() ? "" : " &7| " + facingBlockInfo));
     }

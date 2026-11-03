@@ -1,0 +1,13 @@
+hud:
+  network-size: 'Hálózat mérete: %size%'
+  idle: 'Tétlen'
+  not-generating: 'Nem termel'
+  channel: 'Csatorna:'
+command:
+  no-permission: 'Nincs jogod a HUD be- vagy kikapcsolásához!'
+  disabled: 'A HUD le van tiltva!'
+  disabled-in-world: 'A HUD le van tiltva ebben a világban!'
+  toggled-off: 'HUD kikapcsolva'
+  toggled-on: 'HUD bekapcsolva'
+  version: 'Verzió %version%'
+  issues: 'Hibajelentések'

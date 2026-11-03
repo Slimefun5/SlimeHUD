@@ -1,0 +1,13 @@
+hud:
+  network-size: '网络规模：%size%'
+  idle: '空闲'
+  not-generating: '未发电'
+  channel: '频道：'
+command:
+  no-permission: '你没有切换 HUD 的权限！'
+  disabled: 'HUD 已被禁用！'
+  disabled-in-world: 'HUD 在此世界中已被禁用！'
+  toggled-off: '已关闭 HUD'
+  toggled-on: '已开启 HUD'
+  version: '版本 %version%'
+  issues: '问题反馈'

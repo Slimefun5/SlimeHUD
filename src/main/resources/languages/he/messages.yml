@@ -1,0 +1,13 @@
+hud:
+  network-size: 'גודל הרשת: %size%'
+  idle: 'במנוחה'
+  not-generating: 'לא מייצר'
+  channel: 'ערוץ:'
+command:
+  no-permission: 'אין לך הרשאה להפעיל או לכבות את ה־HUD שלך!'
+  disabled: 'ה־HUD מושבת!'
+  disabled-in-world: 'ה־HUD מושבת בעולם הזה!'
+  toggled-off: 'ה־HUD כובה'
+  toggled-on: 'ה־HUD הופעל'
+  version: 'גרסה %version%'
+  issues: 'דיווח על באגים'

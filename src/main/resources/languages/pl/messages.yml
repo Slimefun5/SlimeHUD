@@ -1,0 +1,13 @@
+hud:
+  network-size: 'Rozmiar sieci: %size%'
+  idle: 'Bezczynny'
+  not-generating: 'Nie wytwarza'
+  channel: 'Kanał:'
+command:
+  no-permission: 'Nie masz uprawnień do przełączania swojego HUD-a!'
+  disabled: 'HUD jest wyłączony!'
+  disabled-in-world: 'HUD jest wyłączony w tym świecie!'
+  toggled-off: 'HUD wyłączony'
+  toggled-on: 'HUD włączony'
+  version: 'Wersja %version%'
+  issues: 'Zgłaszanie błędów'

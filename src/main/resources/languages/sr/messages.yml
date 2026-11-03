@@ -1,0 +1,13 @@
+hud:
+  network-size: 'Величина мреже: %size%'
+  idle: 'Неактиван'
+  not-generating: 'Не производи'
+  channel: 'Канал:'
+command:
+  no-permission: 'Немаш дозволу да укључујеш или искључујеш свој HUD!'
+  disabled: 'HUD је онемогућен!'
+  disabled-in-world: 'HUD је онемогућен у овом свету!'
+  toggled-off: 'HUD искључен'
+  toggled-on: 'HUD укључен'
+  version: 'Верзија %version%'
+  issues: 'Пријава грешака'

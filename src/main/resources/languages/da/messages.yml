@@ -1,0 +1,13 @@
+hud:
+  network-size: 'Netværksstørrelse: %size%'
+  idle: 'Inaktiv'
+  not-generating: 'Producerer ikke'
+  channel: 'Kanal:'
+command:
+  no-permission: 'Du har ikke tilladelse til at slå din HUD til eller fra!'
+  disabled: 'HUD''en er deaktiveret!'
+  disabled-in-world: 'HUD''en er deaktiveret i denne verden!'
+  toggled-off: 'HUD slået fra'
+  toggled-on: 'HUD slået til'
+  version: 'Version %version%'
+  issues: 'Fejlrapporter'

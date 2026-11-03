@@ -1,0 +1,13 @@
+hud:
+  network-size: 'اندازه شبکه: %size%'
+  idle: 'بیکار'
+  not-generating: 'تولید نمی‌کند'
+  channel: 'کانال:'
+command:
+  no-permission: 'اجازه تغییر وضعیت HUD خود را ندارید!'
+  disabled: 'HUD غیرفعال است!'
+  disabled-in-world: 'HUD در این جهان غیرفعال است!'
+  toggled-off: 'HUD خاموش شد'
+  toggled-on: 'HUD روشن شد'
+  version: 'نسخه %version%'
+  issues: 'گزارش اشکال'

@@ -1,0 +1,13 @@
+hud:
+  network-size: 'Mărimea rețelei: %size%'
+  idle: 'Inactiv'
+  not-generating: 'Nu generează'
+  channel: 'Canal:'
+command:
+  no-permission: 'Nu ai permisiunea să pornești sau să oprești HUD-ul tău!'
+  disabled: 'HUD-ul este dezactivat!'
+  disabled-in-world: 'HUD-ul este dezactivat în această lume!'
+  toggled-off: 'HUD oprit'
+  toggled-on: 'HUD pornit'
+  version: 'Versiunea %version%'
+  issues: 'Raportări de erori'

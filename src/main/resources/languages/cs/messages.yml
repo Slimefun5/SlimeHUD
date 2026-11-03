@@ -1,0 +1,13 @@
+hud:
+  network-size: 'Velikost sítě: %size%'
+  idle: 'Nečinný'
+  not-generating: 'Nevyrábí'
+  channel: 'Kanál:'
+command:
+  no-permission: 'Nemáte oprávnění přepínat svůj HUD!'
+  disabled: 'HUD je vypnutý!'
+  disabled-in-world: 'HUD je v tomto světě vypnutý!'
+  toggled-off: 'HUD vypnut'
+  toggled-on: 'HUD zapnut'
+  version: 'Verze %version%'
+  issues: 'Hlášení chyb'

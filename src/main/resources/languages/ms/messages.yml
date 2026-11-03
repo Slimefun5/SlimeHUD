@@ -1,0 +1,13 @@
+hud:
+  network-size: 'Saiz Rangkaian: %size%'
+  idle: 'Melahu'
+  not-generating: 'Tidak menjana'
+  channel: 'Saluran:'
+command:
+  no-permission: 'Anda tiada kebenaran untuk menghidupkan atau mematikan HUD anda!'
+  disabled: 'HUD dilumpuhkan!'
+  disabled-in-world: 'HUD dilumpuhkan di dunia ini!'
+  toggled-off: 'HUD dimatikan'
+  toggled-on: 'HUD dihidupkan'
+  version: 'Versi %version%'
+  issues: 'Laporan pepijat'

@@ -1,0 +1,13 @@
+hud:
+  network-size: 'Tīkla izmērs: %size%'
+  idle: 'Dīkstāvē'
+  not-generating: 'Neražo'
+  channel: 'Kanāls:'
+command:
+  no-permission: 'Tev nav atļaujas pārslēgt savu HUD!'
+  disabled: 'HUD ir atspējots!'
+  disabled-in-world: 'HUD šajā pasaulē ir atspējots!'
+  toggled-off: 'HUD izslēgts'
+  toggled-on: 'HUD ieslēgts'
+  version: 'Versija %version%'
+  issues: 'Kļūdu ziņojumi'

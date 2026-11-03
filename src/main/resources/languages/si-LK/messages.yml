@@ -1,0 +1,13 @@
+hud:
+  network-size: 'ජාලයේ ප්‍රමාණය: %size%'
+  idle: 'අක්‍රියයි'
+  not-generating: 'නිපදවන්නේ නැත'
+  channel: 'නාලිකාව:'
+command:
+  no-permission: 'ඔබේ HUD මාරු කිරීමට ඔබට අවසර නැත!'
+  disabled: 'HUD අක්‍රිය කර ඇත!'
+  disabled-in-world: 'මෙම ලෝකයේ HUD අක්‍රිය කර ඇත!'
+  toggled-off: 'HUD ක්‍රියාවිරහිත කළා'
+  toggled-on: 'HUD ක්‍රියාත්මක කළා'
+  version: 'අනුවාදය %version%'
+  issues: 'දෝෂ වාර්තා'

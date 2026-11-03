@@ -1,0 +1,13 @@
+hud:
+  network-size: 'Nätverksstorlek: %size%'
+  idle: 'Inaktiv'
+  not-generating: 'Genererar inte'
+  channel: 'Kanal:'
+command:
+  no-permission: 'Du har inte behörighet att slå på eller av din HUD!'
+  disabled: 'HUD:en är inaktiverad!'
+  disabled-in-world: 'HUD:en är inaktiverad i den här världen!'
+  toggled-off: 'HUD avstängd'
+  toggled-on: 'HUD påslagen'
+  version: 'Version %version%'
+  issues: 'Felrapporter'

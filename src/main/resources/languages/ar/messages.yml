@@ -1,0 +1,13 @@
+hud:
+  network-size: 'حجم الشبكة: %size%'
+  idle: 'خامل'
+  not-generating: 'لا يولّد'
+  channel: 'القناة:'
+command:
+  no-permission: 'ليس لديك إذن لتبديل واجهة HUD الخاصة بك!'
+  disabled: 'واجهة HUD معطّلة!'
+  disabled-in-world: 'واجهة HUD معطّلة في هذا العالم!'
+  toggled-off: 'تم إيقاف HUD'
+  toggled-on: 'تم تشغيل HUD'
+  version: 'الإصدار %version%'
+  issues: 'الإبلاغ عن الأخطاء'

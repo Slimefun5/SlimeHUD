@@ -1,0 +1,13 @@
+hud:
+  network-size: 'Розмір мережі: %size%'
+  idle: 'Простоює'
+  not-generating: 'Не виробляє'
+  channel: 'Канал:'
+command:
+  no-permission: 'У вас немає дозволу перемикати свій HUD!'
+  disabled: 'HUD вимкнено!'
+  disabled-in-world: 'HUD вимкнено в цьому світі!'
+  toggled-off: 'HUD вимкнено'
+  toggled-on: 'HUD увімкнено'
+  version: 'Версія %version%'
+  issues: 'Повідомлення про помилки'

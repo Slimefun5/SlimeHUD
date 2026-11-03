@@ -1,0 +1,13 @@
+hud:
+  network-size: '네트워크 크기: %size%'
+  idle: '대기 중'
+  not-generating: '생산하지 않음'
+  channel: '채널:'
+command:
+  no-permission: 'HUD를 전환할 권한이 없습니다!'
+  disabled: 'HUD가 비활성화되어 있습니다!'
+  disabled-in-world: '이 월드에서는 HUD가 비활성화되어 있습니다!'
+  toggled-off: 'HUD를 껐습니다'
+  toggled-on: 'HUD를 켰습니다'
+  version: '버전 %version%'
+  issues: '버그 제보'

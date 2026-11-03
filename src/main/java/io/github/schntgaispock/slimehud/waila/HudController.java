@@ -1,5 +1,6 @@
 package io.github.schntgaispock.slimehud.waila;
 
+import io.github.schntgaispock.slimehud.util.Messages;
 import io.github.schntgaispock.slimehud.SlimeHUD;
 import io.github.schntgaispock.slimehud.util.HudBuilder;
 import io.github.schntgaispock.slimehud.util.Util;
@@ -65,7 +66,7 @@ public class HudController {
 
         Network en = EnergyNet.getNetworkFromLocation(request.getLocation());
         int size = getNetworkSize(en);
-        return size < 0 ? "" : "Network Size: " + HudBuilder.getCommaNumber(size);
+        return size < 0 ? "" : Messages.get(request.getPlayer(), "hud.network-size", "Network Size: %size%").replace("%size%", HudBuilder.getCommaNumber(size));
     }
 
     @Nonnull
@@ -99,7 +100,7 @@ public class HudController {
         MachineOperation operation = machine.getMachineProcessor().getOperation(request.getLocation());
 
         if (operation == null) {
-            hudText.append("Idle");
+            hudText.append(Messages.get(request.getPlayer(), "hud.idle", "Idle"));
             if (request.getSlimefunItem() instanceof EnergyNetComponent) {
                 hudText.append(" ").append(processCapacitor(request));
             }
@@ -131,7 +132,7 @@ public class HudController {
         if (generation > 0) {
             hudText.append(HudBuilder.formatEnergyGenerated(generation));
         } else {
-            hudText.append("Not generating");
+            hudText.append(Messages.get(request.getPlayer(), "hud.not-generating", "Not generating"));
         }
 
         if (gen instanceof EnergyNetComponent) {
@@ -155,7 +156,7 @@ public class HudController {
         if (generation > 0) {
             hudText.append(HudBuilder.formatEnergyGenerated(generation));
         } else {
-            hudText.append("Not generating");
+            hudText.append(Messages.get(request.getPlayer(), "hud.not-generating", "Not generating"));
         }
 
         if (gen instanceof EnergyNetComponent) {
@@ -172,7 +173,7 @@ public class HudController {
         }
         CargoNode cn = (CargoNode) request.getSlimefunItem();
         int channel = cn.getSelectedChannel(request.getLocation().getBlock()) + 1;
-        return "Channel: " + Util.getColorFromCargoChannel(channel).toString() + channel;
+        return Messages.get(request.getPlayer(), "hud.channel", "Channel:") + " " + Util.getColorFromCargoChannel(channel).toString() + channel;
     }
 
     @Nonnull
@@ -183,7 +184,7 @@ public class HudController {
         Network cn = CargoNet.getNetworkFromLocation(request.getLocation());
 
         int size = getNetworkSize(cn);
-        return size < 0 ? "" : "Network Size: " + HudBuilder.getCommaNumber(size);
+        return size < 0 ? "" : Messages.get(request.getPlayer(), "hud.network-size", "Network Size: %size%").replace("%size%", HudBuilder.getCommaNumber(size));
     }
 
     private int getNetworkSize(Network network) {

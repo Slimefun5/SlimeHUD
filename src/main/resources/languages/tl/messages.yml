@@ -1,0 +1,13 @@
+hud:
+  network-size: 'Laki ng Network: %size%'
+  idle: 'Nakatigil'
+  not-generating: 'Hindi lumilikha'
+  channel: 'Daluyan:'
+command:
+  no-permission: 'Wala kang pahintulot na buksan o isara ang iyong HUD!'
+  disabled: 'Naka-disable ang HUD!'
+  disabled-in-world: 'Naka-disable ang HUD sa mundong ito!'
+  toggled-off: 'Isinara ang HUD'
+  toggled-on: 'Binuksan ang HUD'
+  version: 'Bersyon %version%'
+  issues: 'Pag-uulat ng mga mali'

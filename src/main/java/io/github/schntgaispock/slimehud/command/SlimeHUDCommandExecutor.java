@@ -1,5 +1,6 @@
 package io.github.schntgaispock.slimehud.command;
 
+import io.github.schntgaispock.slimehud.util.Messages;
 import java.util.Collections;
 import java.util.Map;
 import java.util.UUID;
@@ -18,6 +19,8 @@ import io.github.schntgaispock.slimehud.waila.WAILAManager;
  */
 public class SlimeHUDCommandExecutor implements CommandExecutor {
 
+    private static final String PREFIX = "§a§lSlimeHUD§7> ";
+
     @Override
     public boolean onCommand(CommandSender sender, Command command, String label, String[] args) {
 
@@ -31,19 +34,18 @@ public class SlimeHUDCommandExecutor implements CommandExecutor {
 
             UUID uuid = player.getUniqueId();
 
-            // May add more to the command in the future
             switch (args[0]) {
                 case "toggle":
                     if (!player.hasPermission("slimehud.togglewaila")) {
-                        player.sendMessage("§a§lSlimeHUD§7> §cYou don't have permission to toggle your WAILA HUD!");
+                        player.sendMessage(PREFIX + "§c" + Messages.get(player, "command.no-permission", "You don't have permission to toggle your HUD!"));
                         return true;
                     }
                     if (SlimeHUD.getInstance().getConfig().getBoolean("waila.disabled", false)) {
-                        player.sendMessage("§a§lSlimeHUD§7> §cThe WAILA HUD is disabled!");
+                        player.sendMessage(PREFIX + "§c" + Messages.get(player, "command.disabled", "The HUD is disabled!"));
                         return true;
                     }
                     if (SlimeHUD.getInstance().getConfig().getList("waila.disabled-in", Collections.EMPTY_LIST).contains(player.getWorld().getName())) {
-                        player.sendMessage("§a§lSlimeHUD§7> §cThe WAILA HUD is disabled in this world!");
+                        player.sendMessage(PREFIX + "§c" + Messages.get(player, "command.disabled-in-world", "The HUD is disabled in this world!"));
                         return true;
                     }
                     boolean wailaOn = SlimeHUD.getInstance().getPlayerData().getBoolean(uuid + ".waila", true);
@@ -53,7 +55,7 @@ public class SlimeHUDCommandExecutor implements CommandExecutor {
                     wailas.get(uuid).setPaused(wailaOn);
 
                     SlimeHUD.getInstance().getPlayerData().save();
-                    player.sendMessage("§a§lSlimeHUD§7> HUD toggled " + (wailaOn ? "§coff" : "§aon"));
+                    player.sendMessage(PREFIX + (wailaOn ? "§c" + Messages.get(player, "command.toggled-off", "HUD turned off") : "§a" + Messages.get(player, "command.toggled-on", "HUD turned on")));
                     return true;
             
                 default:
@@ -65,14 +67,13 @@ public class SlimeHUDCommandExecutor implements CommandExecutor {
     }
 
     private void sendInfo(Player player) {
-        player.sendMessage(
+        player.sendMessage(new String[] {
             "",
-            "§a§lSlimeHUD §7- §2Version " + SlimeHUD.getInstance().getDescription().getVersion(),
+            "§a§lSlimeHUD §7- §2" + Messages.get(player, "command.version", "Version %version%").replace("%version%", SlimeHUD.getInstance().getDescription().getVersion()),
             "§7------",
-            "§a§lWiki §7- §2https://schn.pages.dev/slimehud",
-            "§a§lIssues §7- §2https://github.com/SchnTgaiSpock/SlimeHUD/issues",
+            "§a§l" + Messages.get(player, "command.issues", "Bug reports") + " §7- §2https://github.com/Slimefun5/SlimeHUD/issues",
             ""
-        );
+        });
     }
     
 }

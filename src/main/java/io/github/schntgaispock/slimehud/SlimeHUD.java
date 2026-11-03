@@ -1,62 +1,46 @@
 package io.github.schntgaispock.slimehud;
 
+import java.util.logging.Level;
 
-import javax.annotation.Nonnull;
-
-import io.github.schntgaispock.slimehud.placeholder.PlaceholderManager;
-import io.github.schntgaispock.slimehud.translation.TranslationManager;
-import io.github.schntgaispock.slimehud.waila.HudController;
 import org.bstats.bukkit.Metrics;
 import org.bstats.charts.SimplePie;
-import org.bukkit.NamespacedKey;
+import org.bukkit.Bukkit;
 
 import io.github.mooy1.infinitylib.core.AbstractAddon;
 import io.github.mooy1.infinitylib.core.AddonConfig;
 import io.github.schntgaispock.slimehud.command.CommandManager;
+import io.github.schntgaispock.slimehud.placeholder.PlaceholderManager;
+import io.github.schntgaispock.slimehud.waila.HudController;
 import io.github.schntgaispock.slimehud.waila.WAILAManager;
-import io.github.thebusybiscuit.slimefun5.libraries.dough.updater.BlobBuildUpdater;
-
+import io.github.thebusybiscuit.slimefun5.implementation.Slimefun;
 
 public class SlimeHUD extends AbstractAddon {
+
+    private static final int BSTATS_ID = 15883;
 
     AddonConfig playerData;
     static SlimeHUD instance;
     private HudController hudController;
-    private TranslationManager translationManager;
 
     public SlimeHUD() {
-        super("SchnTgaiSpock", "SlimeHUD", "master", "options.auto-update");
+        super("Slimefun5", "SlimeHUD", "main", "options.auto-update");
     }
-
 
     @Override
     public void enable() {
         instance = this;
 
-        getLogger().info("#=================================#");
-        getLogger().info("#    SlimeHUD by SchnTgaiSpock    #");
-        getLogger().info("#=================================#");
-
-        if (getConfig().getBoolean("options.auto-update")) {
-            if (getDescription().getVersion().startsWith("Dev - ")) {
-                new BlobBuildUpdater(this, getFile(), "SlimeHUD", "Dev").start();
-            } else {
-                getLogger().info("This is an unofficial build of SlimeHUD, so auto updates are disabled!");
-                getLogger().info("You can download the official build here: https://blob.build/project/SlimeHUD");
-            }
+        if (!hasBossBars()) {
+            log(Level.SEVERE, "SlimeHUD needs Minecraft 1.9 or above: older versions have no boss bar or action bar to show its HUD on");
+            Bukkit.getPluginManager().disablePlugin(this);
+            return;
         }
 
-        final Metrics metrics = new Metrics(this, 15883);
-        metrics.addCustomChart(
-            new SimplePie("disabled", () -> {
-                return "" + getConfig().getBoolean("waila.disabled");
-            })
-        );
-        metrics.addCustomChart(
-            new SimplePie("waila_location", () -> {
-                return getConfig().getString("waila.location");
-            })
-        );
+        if (addonMetricsEnabled()) {
+            Metrics metrics = new Metrics(this, BSTATS_ID);
+            metrics.addCustomChart(new SimplePie("disabled", () -> String.valueOf(getConfig().getBoolean("waila.disabled"))));
+            metrics.addCustomChart(new SimplePie("waila_location", () -> getConfig().getString("waila.location")));
+        }
 
         playerData = new AddonConfig("player.yml");
 
@@ -64,25 +48,38 @@ public class SlimeHUD extends AbstractAddon {
         CommandManager.setup();
         PlaceholderManager.setup();
         hudController = new HudController();
-        translationManager = new TranslationManager();
+
+        Slimefun.getAddonMessageService().registerTranslations(this);
     }
 
     @Override
     public void disable() {
+        if (playerData != null) {
+            playerData.save();
+        }
         instance = null;
-        getPlayerData().save();
+    }
+
+    /**
+     * @implNote Checked by name before any class of the HUD loads, since those name the boss bar types in their
+     *           fields and would fail to load on 1.8.
+     */
+    private static boolean hasBossBars() {
+        try {
+            Class.forName("org.bukkit.boss.BossBar");
+            return true;
+        } catch (ClassNotFoundException absent) {
+            return false;
+        }
+    }
+
+    /** Core reports every addon's metrics itself unless the server sets {@code metrics.disable-addon-metrics} to false. */
+    private static boolean addonMetricsEnabled() {
+        return Slimefun.getCfg().contains("metrics.disable-addon-metrics") && !Slimefun.getCfg().getBoolean("metrics.disable-addon-metrics");
     }
 
     public static HudController getHudController() {
         return instance.hudController;
-    }
-
-    public static TranslationManager getTranslationManager() {
-        return instance.translationManager;
-    }
-
-    public static NamespacedKey newNamespacedKey(@Nonnull String name) {
-        return new NamespacedKey(SlimeHUD.getInstance(), name);
     }
 
     public AddonConfig getPlayerData() {

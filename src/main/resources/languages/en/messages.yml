@@ -1,0 +1,13 @@
+hud:
+  network-size: 'Network Size: %size%'
+  idle: 'Idle'
+  not-generating: 'Not generating'
+  channel: 'Channel:'
+command:
+  no-permission: 'You don''t have permission to toggle your HUD!'
+  disabled: 'The HUD is disabled!'
+  disabled-in-world: 'The HUD is disabled in this world!'
+  toggled-off: 'HUD turned off'
+  toggled-on: 'HUD turned on'
+  version: 'Version %version%'
+  issues: 'Bug reports'

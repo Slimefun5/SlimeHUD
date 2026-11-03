@@ -1,0 +1,13 @@
+hud:
+  network-size: 'Kích Thước Mạng: %size%'
+  idle: 'Đang nghỉ'
+  not-generating: 'Không phát điện'
+  channel: 'Kênh:'
+command:
+  no-permission: 'Bạn không có quyền bật hoặc tắt HUD của mình!'
+  disabled: 'HUD đã bị vô hiệu hóa!'
+  disabled-in-world: 'HUD đã bị vô hiệu hóa trong thế giới này!'
+  toggled-off: 'Đã tắt HUD'
+  toggled-on: 'Đã bật HUD'
+  version: 'Phiên bản %version%'
+  issues: 'Báo lỗi'

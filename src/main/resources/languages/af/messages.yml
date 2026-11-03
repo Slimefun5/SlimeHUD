@@ -1,0 +1,13 @@
+hud:
+  network-size: 'Netwerkgrootte: %size%'
+  idle: 'Ledig'
+  not-generating: 'Wek nie op nie'
+  channel: 'Kanaal:'
+command:
+  no-permission: 'Jy het nie toestemming om jou HUD aan of af te skakel nie!'
+  disabled: 'Die HUD is gedeaktiveer!'
+  disabled-in-world: 'Die HUD is in hierdie wêreld gedeaktiveer!'
+  toggled-off: 'HUD afgeskakel'
+  toggled-on: 'HUD aangeskakel'
+  version: 'Weergawe %version%'
+  issues: 'Foutverslae'
