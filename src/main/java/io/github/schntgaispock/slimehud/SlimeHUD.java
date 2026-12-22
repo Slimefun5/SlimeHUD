@@ -28,6 +28,11 @@ public class SlimeHUD extends AbstractAddon {
 
     @Override
     public void enable() {
+        if (!RequiredSlimefun.isPresent()) {
+            RequiredSlimefun.disable(this);
+            return;
+        }
+
         instance = this;
 
         if (!hasBossBars()) {

@@ -7,7 +7,7 @@ With PlaceholderAPI installed it also offers `%slimehud_toggle%` and `%slimehud_
 
 | SlimeHUD | Slimefun5 | Minecraft |
 |---|---|---|
-| UNOFFICIAL | 5.3.3+ | 1.9.x to 26.x |
+| UNOFFICIAL | 5.3.3.1+ | 1.9.x to 26.x |
 
 Download the latest release and place it in your server's `plugins/` folder. Slimefun5 must be installed first.
 Minecraft 1.8 has no boss bar or action bar to show the HUD on, so SlimeHUD switches itself off there.
