@@ -2,5 +2,6 @@
   "format": 4,
   "name": "SlimeHUD",
   "importName": "slime-hud",
+  "id": "git:16e7b64cd37555ee3892d28af2e971551e826097",
   "description": "Adds a WAILA HUD for Slimefun items. Lets you see what Slimefun item a block is without breaking it or opening its menu."
 }
