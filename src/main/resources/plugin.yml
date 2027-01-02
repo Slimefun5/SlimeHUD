@@ -6,7 +6,7 @@ description: A utility addon that adds a toggleable WAILA (What Am I Looking At)
 
 main: io.github.schntgaispock.slimehud.SlimeHUD
 
-website: https://github.com/Slimefun5/SlimeHUD
+website: https://slimefun.net
 
 version: ${version}
 

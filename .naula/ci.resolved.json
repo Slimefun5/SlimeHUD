@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "from": "f7ad71a358f0e8e2c11ecdc6e00695578734759295c1b2519c0253ba633a9902",
+  "jobs": {
+    "readme": {
+      "run": [
+        ["node",{"source":".github/actions/generate-readme/generate-readme.ts"},"--offline","--repository","Slimefun5/SlimeHUD","--output","README.md"]
+      ],
+      "writes": [
+        "README.md"
+      ],
+      "minutes": 10,
+      "tools": {
+        "node": "24.23.0"
+      }
+    }
+  }
+}
